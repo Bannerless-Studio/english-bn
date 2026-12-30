@@ -1,8 +1,8 @@
 {
   "key": "en_bn",
   "name": "ইংরেজি (A1–B1)",
-  "tts": "en-US",
-  "stt": "en-US",
+  "tts": "en-GB",
+  "stt": "en-GB",
   "ttsRate": 0.9,
   "levels": [
     {

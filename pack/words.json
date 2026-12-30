@@ -8399,16 +8399,17 @@
   },
   {
     "id": "w0626",
-    "w": "stupid",
+    "w": "polite",
     "lemma": "stupid",
     "pos": "adj",
-    "en": "বোকা",
+    "en": "ভদ্র; মার্জিত",
     "lv": "A2",
     "rank": 626,
     "ft": 1,
-    "pron": "/ˈstuːpɪd/",
+    "pron": "/pəˈlaɪt/",
     "forms": [
-      "stupidest"
+      "politer",
+      "politest"
     ]
   },
   {
@@ -10732,16 +10733,16 @@
   },
   {
     "id": "w0800",
-    "w": "bar",
+    "w": "umbrella",
     "lemma": "bar",
     "pos": "noun",
-    "en": "বার; পানশালা",
+    "en": "ছাতা",
     "lv": "A2",
     "rank": 800,
     "ft": 1,
-    "pron": "/bɑːr/",
+    "pron": "/ʌmˈbrɛlə/",
     "forms": [
-      "bars"
+      "umbrellas"
     ]
   },
   {
@@ -11425,16 +11426,16 @@
   },
   {
     "id": "w0852",
-    "w": "girlfriend",
+    "w": "blanket",
     "lemma": "girlfriend",
     "pos": "noun",
-    "en": "প্রেমিকা; বান্ধবী",
+    "en": "কম্বল",
     "lv": "A2",
     "rank": 852,
     "ft": 1,
-    "pron": "/ˈɡɜːrlfrɛnd/",
+    "pron": "/ˈblæŋkɪt/",
     "forms": [
-      "girlfriends"
+      "blankets"
     ]
   },
   {
@@ -12273,16 +12274,16 @@
   },
   {
     "id": "w0916",
-    "w": "gay",
+    "w": "pillow",
     "lemma": "gay",
-    "pos": "adj",
-    "en": "সমকামী",
+    "pos": "noun",
+    "en": "বালিশ",
     "lv": "A2",
     "rank": 916,
     "ft": 1,
-    "pron": "/ɡeɪ/",
+    "pron": "/ˈpɪləʊ/",
     "forms": [
-      "gays"
+      "pillows"
     ]
   },
   {
@@ -12702,18 +12703,16 @@
   },
   {
     "id": "w0949",
-    "w": "kiss",
+    "w": "suitcase",
     "lemma": "kiss",
-    "pos": "verb",
-    "en": "চুমু খাওয়া",
+    "pos": "noun",
+    "en": "স্যুটকেস; ভ্রমণের ব্যাগ",
     "lv": "A2",
     "rank": 949,
     "ft": 1,
-    "pron": "/kɪs/",
+    "pron": "/ˈsuːtkeɪs/",
     "forms": [
-      "kissed",
-      "kissing",
-      "kisses"
+      "suitcases"
     ]
   },
   {
@@ -14331,14 +14330,17 @@
   },
   {
     "id": "w1071",
-    "w": "boyfriend",
+    "w": "notebook",
     "lemma": "boyfriend",
     "pos": "noun",
-    "en": "প্রেমিক; বয়ফ্রেন্ড",
+    "en": "নোটবুক; খাতা",
     "lv": "A2",
     "rank": 1071,
     "ft": 1,
-    "pron": "/ˈbɔɪfrɛnd/"
+    "pron": "/ˈnəʊtbʊk/",
+    "forms": [
+      "notebooks"
+    ]
   },
   {
     "id": "w1072",
@@ -15969,14 +15971,17 @@
   },
   {
     "id": "w1197",
-    "w": "smoking",
+    "w": "backpack",
     "lemma": "smoking",
     "pos": "noun",
-    "en": "ধূমপান",
+    "en": "ব্যাকপ্যাক; পিঠের ব্যাগ",
     "lv": "A2",
     "rank": 1197,
     "ft": 2,
-    "pron": "/ˈsmoʊkɪŋ/"
+    "pron": "/ˈbækpæk/",
+    "forms": [
+      "backpacks"
+    ]
   },
   {
     "id": "w1198",
@@ -17972,17 +17977,16 @@
   },
   {
     "id": "w1351",
-    "w": "divorce",
+    "w": "calendar",
     "lemma": "divorce",
-    "pos": "verb",
-    "en": "বিবাহবিচ্ছেদ করা; তালাক দেওয়া",
+    "pos": "noun",
+    "en": "ক্যালেন্ডার; পঞ্জিকা",
     "lv": "B1",
     "rank": 1351,
     "ft": 1,
-    "pron": "/dɪˈvɔːrs/",
+    "pron": "/ˈkælɪndə/",
     "forms": [
-      "divorced",
-      "divorcing"
+      "calendars"
     ]
   },
   {
@@ -18126,14 +18130,17 @@
   },
   {
     "id": "w1363",
-    "w": "racist",
+    "w": "receipt",
     "lemma": "racist",
-    "pos": "adj",
-    "en": "বর্ণবাদী",
+    "pos": "noun",
+    "en": "রসিদ",
     "lv": "B1",
     "rank": 1363,
     "ft": 1,
-    "pron": "/ˈreɪsɪst/"
+    "pron": "/rɪˈsiːt/",
+    "forms": [
+      "receipts"
+    ]
   },
   {
     "id": "w1364",
@@ -18528,16 +18535,16 @@
   },
   {
     "id": "w1394",
-    "w": "idiot",
+    "w": "envelope",
     "lemma": "idiot",
     "pos": "noun",
-    "en": "বোকা; নির্বোধ",
+    "en": "খাম",
     "lv": "B1",
     "rank": 1394,
     "ft": 1,
-    "pron": "/ˈɪdiət/",
+    "pron": "/ˈɛnvələʊp/",
     "forms": [
-      "idiots"
+      "envelopes"
     ]
   },
   {
@@ -20313,16 +20320,16 @@
   },
   {
     "id": "w1532",
-    "w": "affair",
+    "w": "balcony",
     "lemma": "affair",
     "pos": "noun",
-    "en": "বিষয়; সম্পর্ক",
+    "en": "বারান্দা",
     "lv": "B1",
     "rank": 1532,
     "ft": 1,
-    "pron": "/əˈfɛr/",
+    "pron": "/ˈbælkəni/",
     "forms": [
-      "affairs"
+      "balconies"
     ]
   },
   {
@@ -20977,14 +20984,17 @@
   },
   {
     "id": "w1585",
-    "w": "sexual",
+    "w": "curtain",
     "lemma": "sexual",
-    "pos": "adj",
-    "en": "যৌন",
+    "pos": "noun",
+    "en": "পর্দা",
     "lv": "B1",
     "rank": 1585,
     "ft": 1,
-    "pron": "/ˈsɛkʃuəl/"
+    "pron": "/ˈkɜːtən/",
+    "forms": [
+      "curtains"
+    ]
   },
   {
     "id": "w1586",
@@ -21325,14 +21335,17 @@
   },
   {
     "id": "w1613",
-    "w": "killing",
+    "w": "kettle",
     "lemma": "killing",
     "pos": "noun",
-    "en": "হত্যাকাণ্ড; খুন",
+    "en": "কেটলি",
     "lv": "B1",
     "rank": 1613,
     "ft": 1,
-    "pron": "/ˈkɪlɪŋ/"
+    "pron": "/ˈkɛtəl/",
+    "forms": [
+      "kettles"
+    ]
   },
   {
     "id": "w1614",
@@ -21926,14 +21939,17 @@
   },
   {
     "id": "w1661",
-    "w": "killer",
+    "w": "basket",
     "lemma": "killer",
     "pos": "noun",
-    "en": "খুনি; ঘাতক",
+    "en": "ঝুড়ি",
     "lv": "B1",
     "rank": 1661,
     "ft": 1,
-    "pron": "/ˈkɪlər/"
+    "pron": "/ˈbɑːskɪt/",
+    "forms": [
+      "baskets"
+    ]
   },
   {
     "id": "w1662",
@@ -23004,16 +23020,16 @@
   },
   {
     "id": "w1744",
-    "w": "assault",
+    "w": "carpet",
     "lemma": "assault",
-    "pos": "verb",
-    "en": "হামলা করা; আক্রমণ করা",
+    "pos": "noun",
+    "en": "কার্পেট; গালিচা",
     "lv": "B1",
     "rank": 1744,
     "ft": 1,
-    "pron": "/əˈsɔːlt/",
+    "pron": "/ˈkɑːpɪt/",
     "forms": [
-      "assaulted"
+      "carpets"
     ]
   },
   {
@@ -23727,14 +23743,17 @@
   },
   {
     "id": "w1802",
-    "w": "israeli",
+    "w": "bakery",
     "lemma": "israeli",
-    "pos": "adj",
-    "en": "ইসরায়েলি",
+    "pos": "noun",
+    "en": "বেকারি",
     "lv": "B1",
     "rank": 1802,
     "ft": 2,
-    "pron": "/ɪzˈreɪli/"
+    "pron": "/ˈbeɪkəri/",
+    "forms": [
+      "bakeries"
+    ]
   },
   {
     "id": "w1803",
@@ -24383,14 +24402,17 @@
   },
   {
     "id": "w1854",
-    "w": "naked",
+    "w": "pharmacy",
     "lemma": "naked",
-    "pos": "adj",
-    "en": "নগ্ন; খালি",
+    "pos": "noun",
+    "en": "ফার্মেসি; ওষুধের দোকান",
     "lv": "B1",
     "rank": 1854,
     "ft": 2,
-    "pron": "/ˈneɪkɪd/"
+    "pron": "/ˈfɑːməsi/",
+    "forms": [
+      "pharmacies"
+    ]
   },
   {
     "id": "w1855",
@@ -24949,14 +24971,17 @@
   },
   {
     "id": "w1899",
-    "w": "dumb",
+    "w": "nephew",
     "lemma": "dumb",
-    "pos": "adj",
-    "en": "বোকা; নির্বাক",
+    "pos": "noun",
+    "en": "ভাইপো; ভাগ্নে",
     "lv": "B1",
     "rank": 1899,
     "ft": 2,
-    "pron": "/dʌm/"
+    "pron": "/ˈnɛfjuː/",
+    "forms": [
+      "nephews"
+    ]
   },
   {
     "id": "w1900",
@@ -25046,16 +25071,16 @@
   },
   {
     "id": "w1907",
-    "w": "strip",
+    "w": "niece",
     "lemma": "strip",
     "pos": "noun",
-    "en": "ফালি; পট্টি",
+    "en": "ভাইঝি; ভাগ্নি",
     "lv": "B1",
     "rank": 1907,
     "ft": 2,
-    "pron": "/strɪp/",
+    "pron": "/niːs/",
     "forms": [
-      "stripped"
+      "nieces"
     ]
   },
   {
@@ -25416,14 +25441,17 @@
   },
   {
     "id": "w1936",
-    "w": "palestinian",
+    "w": "scarf",
     "lemma": "palestinian",
-    "pos": "adj",
-    "en": "ফিলিস্তিনি",
+    "pos": "noun",
+    "en": "স্কার্ফ; ওড়না",
     "lv": "B1",
     "rank": 1936,
     "ft": 2,
-    "pron": "/ˌpæləˈstɪniən/"
+    "pron": "/skɑːf/",
+    "forms": [
+      "scarves"
+    ]
   },
   {
     "id": "w1937",
@@ -25467,14 +25495,17 @@
   },
   {
     "id": "w1940",
-    "w": "liberal",
+    "w": "forecast",
     "lemma": "liberal",
-    "pos": "adj",
-    "en": "উদারপন্থী; উদার",
+    "pos": "noun",
+    "en": "পূর্বাভাস",
     "lv": "B1",
     "rank": 1940,
     "ft": 2,
-    "pron": "/ˈlɪbərəl/"
+    "pron": "/ˈfɔːkɑːst/",
+    "forms": [
+      "forecasts"
+    ]
   },
   {
     "id": "w1941",
@@ -25765,14 +25796,17 @@
   },
   {
     "id": "w1964",
-    "w": "insane",
+    "w": "workshop",
     "lemma": "insane",
-    "pos": "adj",
-    "en": "পাগল; উন্মাদ",
+    "pos": "noun",
+    "en": "কর্মশালা; কারখানা",
     "lv": "B1",
     "rank": 1964,
     "ft": 2,
-    "pron": "/ɪnˈseɪn/"
+    "pron": "/ˈwɜːkʃɒp/",
+    "forms": [
+      "workshops"
+    ]
   },
   {
     "id": "w1965",
