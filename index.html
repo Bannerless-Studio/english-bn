@@ -3408,6 +3408,7 @@ function storyNextPassage(passages, words, pack, prog, reviewOnly, sn, rng, canL
   const done = (isObj(p.read) && isObj(p.read.done)) ? p.read.done : {};
   const cands = list.filter(ps => { const r = done[ps.id];
     return isObj(r) && typeof r.sc === "number" && typeof r.n === "number" && r.s !== now; });
+  const hasUnread = !reviewOnly && list.some(ps => ps && !done[ps.id]);
   if(typeof rng !== "function") rng = seededRng(hashSeed("read:" + now + ":" + Object.keys(done).reduce((a, k) => a + ((isObj(done[k]) && done[k].x) || 0), 0)));
   let lastS = -Infinity, lastLs = -Infinity;
   Object.keys(done).forEach(k => { const r = done[k]; if(!isObj(r)) return;
@@ -3416,26 +3417,34 @@ function storyNextPassage(passages, words, pack, prog, reviewOnly, sn, rng, canL
   if(lastS > -Infinity && lastLs < lastS){
     const hear = cands.filter(ps => typeof canListen === "function" && canListen(ps));
     const never = hear.filter(ps => typeof done[ps.id].ls !== "number");
-    const picked = never.length ? randomMin(never, () => 0, rng) : randomMin(hear, q => done[q.id].ls, rng);
+    const picked = never.length ? randomMin(never, () => 0, rng) : (!hasUnread ? randomMin(hear, q => done[q.id].ls, rng) : null);
     if(picked) return { p: picked, reason: "reread", mode: "listen" };
   }
   if(!reviewOnly){
     const wm = wordMapOf(words);
     const lset = new Set(learnedWords(wm.list, pack, p).map(w => w.id));
     const ids = levelIds(pack), anchor = storyAnchorIndex(list, pack, p, done);
-    const ready = [];
+    const ready = [], unread = [];
     list.forEach((ps, idx) => {
       if(!ps || done[ps.id]) return;
       const fam = passageFamiliarity(ps, wm.list, p, pack, lset);
-      if(fam.ready) ready.push({ p: ps, fam, idx, band: storyReadyBand(fam, cfg.readReady) });
+      const item = { p: ps, fam, idx, band: storyReadyBand(fam, cfg.readReady) };
+      unread.push(item);
+      if(fam.ready) ready.push(item);
     });
     if(ready.length){
       ready.sort((a, b) => rankStoryCandidate(a, b, ids, anchor));
       return { p: ready[0].p, reason: "new", mode: "read", fam: ready[0].fam };
     }
+    if(unread.length){
+      unread.sort((a, b) => rankStoryCandidate(a, b, ids, anchor));
+      return { p: unread[0].p, reason: "new", mode: "read", fam: unread[0].fam, warmup: true };
+    }
   }
-  const weak = cands.filter(ps => done[ps.id].sc < done[ps.id].n);
-  const picked = randomMin(weak.length ? weak : cands, q => done[q.id].x || 0, rng);
+  const pool = cands.length > 1 ? cands.filter(ps => done[ps.id].s !== now - 1) : cands;
+  const use = pool.length ? pool : cands;
+  const weak = use.filter(ps => done[ps.id].sc < done[ps.id].n);
+  const picked = randomMin(weak.length ? weak : use, q => (done[q.id].x || 0) * 1000 + (done[q.id].s || 0), rng);
   return picked ? { p: picked, reason: "reread", mode: "read" } : null;
 }
 function storyCatalog(passages, words, pack, prog, units){
@@ -7051,7 +7060,7 @@ const sessStore = (() => {
 // while the page is still parsing, when boot resumes. A page built without it falls back to
 // the trailing <!--ve-build--> marker, read once parsing is over; dev mode has neither. A pack
 // fingerprint is added either way.
-const VE_BUILD = "351669756-2567883";
+const VE_BUILD = "4184787583-2568442";
 const SESSION_PACK_FP = VC.sessionHash(JSON.stringify([PACK, WORDS.map(w => w.id), SENTENCES.length, PASSAGE_LIST.map(p => p.id), CHAR_LIST.length, LESSON_LIST.length]));
 let sessBuildMark = /^__VE_/.test(VE_BUILD) ? null : VE_BUILD;
 function sessionBuild(){
@@ -7972,7 +7981,7 @@ function todayRender(){
   const xNotice = showScriptNotice();
   const sfLearn = STORY_FIRST && !pz && (!snap || (snap.stage && snap.stage.kind === "words")) ? VC.storyLearnPlan(PASSAGE_LIST, WORDS, PACK, prog, CHAR_LIST) : null;
   const sfStory = STORY_FIRST && !idle && !choice && !xChoice ? (
-    readNext ? { p: readNext.p, mode: readNext.mode, warmup: false }
+    readNext ? { p: readNext.p, mode: readNext.mode, warmup: !!readNext.warmup }
       : (!pz && sfLearn && sfLearn.passage ? { p: sfLearn.passage, mode: "read", warmup: true } : null)
   ) : null;
   const sfHeroP = STORY_FIRST && !idle && !choice && !xChoice ? ((sfStory && sfStory.p) || (VC.storyCatalog(PASSAGE_LIST, WORDS, PACK, prog, CHAR_LIST).recommended || {}).p || null) : null;
@@ -8226,6 +8235,7 @@ function todayStep(){
         if(sp){ r = { p: sp, reason: todayStepState.sfStoryWarmup ? "warmup" : "new", mode: todayStepState.sfStoryMode || "read" }; warmup = !!todayStepState.sfStoryWarmup; }
       }
       if(!r) r = todayReadItem(true);
+      if(r && r.warmup) warmup = true;
       if(!r && !paused()){
         const sfPlan = VC.storyLearnPlan(PASSAGE_LIST, WORDS, PACK, prog, CHAR_LIST);
         if(sfPlan && sfPlan.passage){ r = { p: sfPlan.passage, reason: "warmup", mode: "read" }; warmup = true; }
@@ -9926,4 +9936,4 @@ function legacyFailHTML(why){
 </script>
 </body>
 </html>
-<!--ve-build:2895370216-2567203-->
+<!--ve-build:407945805-2567763-->
